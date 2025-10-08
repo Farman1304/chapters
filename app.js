@@ -43,7 +43,29 @@ console.log(index3);
 
 var city = 'hyderabad';
 
+var nameChange = city.replace ('hyder', 'Islam');
+
+console.log('city name before ' + city)
+console.log( 'city name after ' + nameChange)
 
 
 
+var message = '“Ali and Sami are best friends. They play cricket and football together.';
 
+var newMassage = message.replaceAll('and' , '&');
+console.log('message with and :  ' + message)
+
+console.log( 'message  with &  : '  + newMassage)
+
+var number = 472;
+
+var stringNum = number.toString()
+
+console.log(number)
+console.log('type  ' + typeof number)
+console.log('type  ' + typeof stringNum)
+
+var fruit = prompt('enter to convert to uppercase')
+var upperCase = fruit.toUpperCase ();
+
+console.log(upperCase);
